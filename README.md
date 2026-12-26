@@ -4,16 +4,14 @@
 
 A portfolio project by Klicka Studios.
 
-[Try the interactive demo](https://klicka-studio.montessori-m-5975.chatgpt.site/demo.html?project=aureon&lang=en) · [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#aureon)
+[Launch web application](https://aureon-klicka-trial.montessori-m-5975.chatgpt.site/) | [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#aureon)
 
-Browse sample products, build a cart and simulate checkout. The full prototype also includes merchant inventory and order management.
+Explore the original AUREON storefront and its guest trial backend: browse the 30-product demo catalogue, compare products, add them to the cart, place a fictional order and download a sample PDF receipt. The merchant workspace also supports inventory and order management.
 
-The browser experience is a separate, simplified interactive showcase with fictional data. It is not the full application.
-
-## Availability
-
-The interactive browser demo is available. A standalone full-version download has not been published.
+**Trial:** use fictional information only. No real payment is processed. Guest workspaces are isolated and temporary; a standalone installation package is not published.
 
 ## Source code and rights
 
-This public repository is a product information and distribution page only. The original implementation and development repository are private. No open-source license is granted. Copyright © 2026 Klicka Studios. All rights reserved.
+This public repository is a product information and distribution page only. The original implementation and development repository are private. No open-source license is granted. Copyright (c) 2026 Klicka Studios. All rights reserved.
+
+Contact: [klickastudios@gmail.com](mailto:klickastudios@gmail.com)
